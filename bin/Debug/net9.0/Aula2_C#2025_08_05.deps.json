@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "Aula2_C#2025_08_05/1.0.0": {
+        "runtime": {
+          "Aula2_C#2025_08_05.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Aula2_C#2025_08_05/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
